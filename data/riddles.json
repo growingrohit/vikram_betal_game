@@ -1,0 +1,32 @@
+[
+  {
+    "id": "riddle_01",
+    "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+    "choices": ["A shadow", "An echo", "A spirit", "The moon"],
+    "correct_index": 1
+  },
+  {
+    "id": "riddle_02",
+    "question": "The more you take, the more you leave behind. What are they?",
+    "choices": ["Footsteps", "Memories", "Breaths", "Secrets"],
+    "correct_index": 0
+  },
+  {
+    "id": "riddle_03",
+    "question": "I have cities, but no houses. I have mountains, but no trees. I have water, but no fish. What am I?",
+    "choices": ["A dream", "A map", "The night sky", "A story"],
+    "correct_index": 1
+  },
+  {
+    "id": "riddle_04",
+    "question": "What belongs to you, but others use it more than you do?",
+    "choices": ["Your name", "Your sword", "Your courage", "Your shadow"],
+    "correct_index": 0
+  },
+  {
+    "id": "riddle_05",
+    "question": "I am not alive, but I grow. I do not have lungs, but I need air. I do not have a mouth, but water kills me. What am I?",
+    "choices": ["Fire", "A ghost", "Betal", "Stone"],
+    "correct_index": 0
+  }
+]
