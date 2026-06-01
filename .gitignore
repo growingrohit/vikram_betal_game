@@ -11,3 +11,16 @@
 .env.development.local
 .env.test.local
 .env.production.local
+
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+*.pyzwzw
+*.pyzwzwz
